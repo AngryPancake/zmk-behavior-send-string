@@ -1,0 +1,9 @@
+/dts-v1/;
+
+/ {
+    charmap_us: character_map_us {
+        compatible = "zmk,character-map";
+        behavior = <&kp>;
+        map = <0x20 SPACE>;
+    };
+};

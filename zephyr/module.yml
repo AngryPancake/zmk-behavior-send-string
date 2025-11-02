@@ -1,0 +1,10 @@
+# zephyr/module.yml
+name: zmk-send-string
+# version: 0.1.0
+# description: "Send-string behavior for ZMK (out-of-tree)"
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    dts_root: .
+    # dts_include: .

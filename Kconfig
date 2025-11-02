@@ -1,0 +1,16 @@
+# zephyr/Kconfig
+menu "zmk send-string module"
+
+config ZMK_SEND_STRING_MODULE
+    bool "Enable zmk-send-string module"
+    default y
+
+
+config ZMK_SEND_STRING_DEFAULT_WAIT_MS
+    int "Default time to wait (in milliseconds) before pressing the next key in the text"
+    default 0
+
+config ZMK_SEND_STRING_DEFAULT_TAP_MS
+    int "Default time to wait (in milliseconds) between the press and release for each key in the text"
+    default 5
+endmenu
